@@ -18,7 +18,8 @@ env:
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest
+    # Pinned: Playwright 1.54.x does not support ubuntu-26.04 (what ubuntu-latest now resolves to).
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
     
