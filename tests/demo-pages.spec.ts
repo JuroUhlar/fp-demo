@@ -2,15 +2,12 @@ import { test } from '@playwright/test';
 import { checkDemoPageVisitorIds } from './test_utils';
 
 // Array of all demo URLs to test
+// Removed (dead proxy hosts): /cloudflare-manual-setup, /cloudfront-v2-staging, /cloudfront-v2-staging-diff-env, /cloudfront-v2-staging-diff-env-2
 const demoUrls = [
   '/cloudflare-production',
-  '/cloudflare-manual-setup',
   '/cloudflare-staging',
   '/cloudflare-staging-diff-env',
   '/cloudflare-staging-diff-env-2',
-  '/cloudfront-v2-staging',
-  '/cloudfront-v2-staging-diff-env',
-  '/cloudfront-v2-staging-diff-env-2',
   '/proxy/demo',
   '/proxy-staging/demo',
   '/proxy-staging/demo-diff-env',
